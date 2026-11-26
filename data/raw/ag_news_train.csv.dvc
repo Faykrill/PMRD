@@ -1,0 +1,5 @@
+outs:
+- md5: 45360ae94331cc8f2799b778aaae8979
+  size: 28091349
+  hash: md5
+  path: ag_news_train.csv

@@ -1,0 +1,5 @@
+outs:
+- md5: b8084a3d9b8cc8e9499c244e66c71b68
+  size: 1771138
+  hash: md5
+  path: ag_news_test.csv
